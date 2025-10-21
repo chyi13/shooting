@@ -159,6 +159,19 @@ ClientBin/
 *.publishsettings
 node_modules/
 
+# Vite build output
+dist/
+dist-ssr/
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~
+
 # RIA/Silverlight projects
 Generated_Code/
 
